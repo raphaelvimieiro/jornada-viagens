@@ -1,5 +1,25 @@
+/*backgound
+Botoes
+Cores de textos
+*/
+
+:root{
+    --backgournd-primary-color: #ffff;
+     --backgournd-secondary-color: #f5f5f5 ;
+      --backgournd-tertiary-color: #0000;
+
+      --button-prymary-color: #8F0101;
+      --button-secondary-color: #B81515;
+
+      --text-primary-color: #222222 ;
+      --text-secondary-color: #FFFFFF; 
+      
+}
+
+
 body , img , h1, p, fieldset, legend,label, input, select, textarea, button {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
 }
+
